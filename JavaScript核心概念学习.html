@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript基础入门练习</title>
+    <style>
+        body{padding: 30px; font-size: 16px;}
+    </style>
+</head>
+<body>
+    <h2>JS基础知识点课堂作业</h2>
+    <p>包含：变量定义、数据类型、表达式、流程控制、函数</p>
+
+    <!-- 手写JavaScript代码区域 老师要求的script标签 -->
+    <script>
+        // ========== 1. 变量定义 & 变量类型 ==========
+        // let 声明变量
+        let stuName = "张三";      // 字符串类型 String
+        let stuAge = 19;          // 数字类型 Number
+        let isFinish = false;     // 布尔类型 Boolean
+        let score;                // 未定义类型 Undefined
+        let data = null;          // 空类型 Null
+
+        // 在控制台输出变量，查看效果
+        console.log("学生姓名：",stuName);
+        console.log("学生年龄：",stuAge);
+        console.log("是否完成作业：",isFinish);
+
+        // ========== 2. 表达式（算术表达式、关系表达式） ==========
+        let a = 20;
+        let b = 6;
+        // 算术运算表达式
+        let sum = a + b;
+        let reduce = a - b;
+        let multiply = a * b;
+        let divide = a / b;
+
+        // 关系表达式（结果为true/false）
+        let res1 = a > b;
+        let res2 = a == b;
+
+        console.log("加法运算：",sum);
+        console.log("大小比较：",res1);
+
+        // ========== 3. 流程控制 分支结构 if...else ==========
+        if(stuAge >= 18){
+            console.log("该学生已是成年人");
+        }else{
+            console.log("该学生是未成年人");
+        }
+
+        // ========== 4. 流程控制 循环结构 for循环 ==========
+        // 计算1~10累加和
+        let total = 0;
+        for(let i = 1; i <= 10; i++){
+            total = total + i;
+            console.log("当前循环次数：",i,"累加和：",total);
+        }
+
+        // ========== 5. 函数 自定义函数+调用 ==========
+        // 定义一个求和函数
+        function addNum(x,y){
+            return x + y;
+        }
+        // 调用函数
+        let fnResult = addNum(55,45);
+        console.log("函数计算结果：",fnResult);
+
+        // 页面弹窗，方便老师直接看到运行提示
+        window.onload = function(){
+            alert("JS基础页面加载完成！按F12打开控制台查看全部代码运行结果");
+        }
+    </script>
+</body>
+</html>
